@@ -1,0 +1,15 @@
+{
+    "vals_to_show": ["appName","roleName","isSystem","groupName","password","Permission"],
+    "labels_to_show": ["App","Role","System","Group","password","Perm"],
+    "database": {
+        "server": "100.116.122.186",
+		"user": "sa",
+        "password": "ZP3Jsr3BAQe73aa",
+		"database": "ACCCM"
+    },
+    "files": {
+        "file_prev_data": "./newlog_cmgr_prev.dat",
+		"file_new_logt": "./LOG_",
+        "file_auditdb": "./audit_log_DB.dat"
+    }
+}

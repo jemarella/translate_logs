@@ -1,0 +1,5 @@
+*/5 * * * * /home/admin/newlog_cmsdb.sh
+50 23 * * * /home/admin/get_adminlog.sh
+54 23 * * * /home/admin/newlog_cms.sh
+58 23 * * * /home/admin/newlog_cmgr.sh
+05 00 * * * /home/admin/put_LTlogs.sh

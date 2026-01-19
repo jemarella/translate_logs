@@ -1,0 +1,16 @@
+{
+    "vals_to_show": [
+    ],
+    "files": {
+        "file_quantum_sec": "./quantumSecurity.log",
+		"file_quantum_aud": "./quantumAudit.log",
+        "file_prev_audit": "./newlog_smgr_prev.dat",
+        "file_prev_secu": "./newlog_smgr_prev.dat",
+		"file_new_audit": "./SM_Auditlog2_"    ,    
+        "file_new_sm_sess": "./Sessions_",
+        "file_new_sm_audit": "./SM_Auditlog_"   
+    },
+    "other": {
+        "window_time_secs": 5
+    }
+}

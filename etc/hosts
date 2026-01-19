@@ -1,0 +1,12 @@
+# Jesus, this file is only as a **REFERENCE** , you have to update your /etc/hosts file accordingly 
+# to add the server names for your environment, in this case my environment requiered
+# the line for 100.116.122.91 to know where the customer's CMS is located 
+
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+192.168.1.1 att31dc61bk2 att31dc61bk2
+100.124.122.151 att31dc61cccmssec1.avayacloud.com       att31dc61cccmssec1 secon
+dary survivable1
+100.116.122.151 att31dc53cccms.avayacloud.com   att31dc53cccms primary
+100.115.0.35    plsatvmdc53.pci.avaya.com
+100.116.122.91 att31dc53db1.avayacloud.com   att31dc53db1

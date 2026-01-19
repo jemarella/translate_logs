@@ -1,0 +1,12 @@
+#Jesus - THIS FILE MUST EXIST in /opt/IBM/Informix/etc directory (directory where informix client is installed)
+#first you can compare to original sqlhosts after a fresh installation 
+#this file also depends on the customer's CMS server
+#you can compare with the file in customer's server to understand what is requiered
+
+cms_ol onipcstr localhost.localdomain cms_ol
+oacms_ol onipcstr localhost.localdomain oacms_ol
+cms_net onsoctcp att31dc53cccms 50000
+cms_att31dc53cccms onsoctcp att31dc53cccms 50001
+cms_pri onsoctcp primary pri_soc
+cms_sec onsoctcp secondary sec_soc
+

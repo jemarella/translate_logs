@@ -1,0 +1,26 @@
+{
+    "lfeatures": {
+        "adm": "Agent Administration",
+        "crpt": "Custom Reports",
+        "dict": "Dictionary",
+        "xcpt": "Exceptions",
+        "fcast": "Forescast",
+        "mail": "Mail",
+        "maint": "Maintenance",
+        "rpt": "Reports",
+        "setup": "System Setup",
+        "ttbl": "Timetable",
+        "perm": "User Permissions",
+        "unix": "UNIX (r) System",
+        "ccadm": "Call Center Admin",
+        "tenant": "Tenant",
+		"pw": "Password"
+    },
+    "files": {
+        "file_curr_feat": "./newlog_cms_feat.dat",
+		"file_chg_feat": "./newlog_cms.dat",
+		"file_log_name": "./admin_chg.log",
+		"file_log_prev": "./admin_chg.l.01",
+		"file_new_admin": "./ChgUser"
+    }
+}
